@@ -20,7 +20,7 @@ const Schedule = () => {
       'service_2amzjds',
       'template_v3k1c2o',
       form,
-      'MU7jAXxb5HHIYpQ3I'
+      'IVTgZkD2e5ZS402iz'
     ).then(
       (result) => {
         console.log('Email successfully sent!', result.text);

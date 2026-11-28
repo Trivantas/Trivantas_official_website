@@ -36,7 +36,7 @@ const Contact = () => {
           'service_i8s6s0m',   // replace with your EmailJS service ID
           'template_szjcjqt',  // replace with your EmailJS template ID
           form.current,
-          'MU7jAXxb5HHIYpQ3I'    // replace with your EmailJS public key
+          'IVTgZkD2e5ZS402iz'    // replace with your EmailJS public key
         )
         .then(
           () => {
