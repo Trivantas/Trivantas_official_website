@@ -7,6 +7,7 @@ import {
 } from '../data/waterTreatmentCatalog';
 
 import stpImg from '@/assets/sewage-treatment-plant.jpg';
+import stpProductImg from '@/assets/STP.jpeg';
 import etpImg from '@/assets/effluent-treatment-plants.jpeg';
 import chRoAndUfImg from '@/assets/ChROandUF.png';
 import waterFiltrationTreatmentsImg from '@/assets/waterfiltrationtreatments.png';
@@ -17,7 +18,7 @@ export type WaterTreatmentProduct = WaterTreatmentItem;
 export { slugify, getWaterTreatmentSlug, getWaterTreatmentBySlug };
 
 export const waterTreatmentImageMap: Record<string, string> = {
-  stp: stpImg,
+  stp: stpProductImg,
   etp: etpImg,
   membranePlants: chRoAndUfImg,
   mineralWater: waterFiltrationTreatmentsImg,

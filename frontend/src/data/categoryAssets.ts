@@ -66,6 +66,7 @@ import rfAdmittanceLevelSwitchImg from '@/assets/rf-admittance-level-switch.png'
 
 import zldImg from '@/assets/ZLD.jpeg';
 import stpImg from '@/assets/sewage-treatment-plant.jpg';
+import stpProductImg from '@/assets/STP.jpeg';
 import etpImg from '@/assets/effluent-treatment-plants.jpeg';
 import lubricationImg from '@/assets/lubrication-system.png';
 import desalinationImg from '@/assets/desalination.jpeg';
@@ -78,6 +79,7 @@ import mobileFilterImg from '@/assets/mobile-type-filters.jpeg';
 import pressureBedImg from '@/assets/compact-pressure-bed-filters.png';
 import chRoAndUfImg from '@/assets/ChROandUF.png';
 import waterFiltrationTreatmentsImg from '@/assets/waterfiltrationtreatments.png';
+import compactBandImg from '@/assets/compactbandfilter.png';
 import magneticTypeChipConveyorImg from '@/assets/Magnetic Type Chip Conveyor.jpg';
 import coolingConveyorsImg from '@/assets/Cooling Conveyors.jpg';
 import aeroMechanicalConveyorsImg from '@/assets/Aero-Mechanical Conveyors.jpg';
@@ -179,10 +181,11 @@ export const PRODUCT_IMAGE_MAP: Record<string, string> = {
 
   // Filtration & Water Treatment
   paperBand: paperBandFilterImg,
+  compactBand: compactBandImg,
   oilSkimmer: oilSkimmerImg,
   magneticSeparator: magneticSeparatorImg,
   zld: zldImg,
-  stp: stpImg,
+  stp: stpProductImg,
   etp: etpImg,
   desalination: desalinationImg,
   sumpCleaner: sumpCleanerImg,
@@ -241,7 +244,6 @@ export const productsWithoutImages = [
   "Water Purifiers",
   "Reusable Food Oil Filters",
   "High-Temperature Cooking Oil Filtration Units",
-  "Compact Band Filters",
   "Individual Machine Coolant Filters",
   "Compact Filters",
   "Oil Recovery Press Units",

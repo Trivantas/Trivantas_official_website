@@ -54,10 +54,11 @@ export const PRODUCT_IMAGEKEY_TO_ASSET_BASE: Record<string, string[]> = {
 
   // Filtration & Water Treatment
   paperBand: ["paper-band-filter-new"],
+  compactBand: ["compactbandfilter"],
   oilSkimmer: ["oil-skimmer"],
   magneticSeparator: ["magnetic-separators-new"],
   zld: ["ZLD"],
-  stp: ["sewage-treatment-plant"],
+  stp: ["STP"],
   etp: ["effluent-treatment-plants"],
   desalination: ["desalination"],
   sumpCleaner: ["sump-cleaner"],

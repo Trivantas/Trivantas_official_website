@@ -18,6 +18,7 @@ import mobileFilterImg from '@/assets/mobile-type-filters.jpeg';
 import pressureBedImg from '@/assets/compact-pressure-bed-filters.png';
 import chRoAndUfImg from '@/assets/ChROandUF.png';
 import waterFiltrationTreatmentsImg from '@/assets/waterfiltrationtreatments.png';
+import compactBandImg from '@/assets/compactbandfilter.png';
 
 export type FiltrationProduct = FiltrationItem;
 export { slugify, getFiltrationSlug, getFiltrationBySlug };
@@ -27,6 +28,7 @@ export const filtrationImageMap: Record<string, string> = {
   centralCoolant: centralCoolantImg,
   magneticSeparator: magneticSeparatorImg,
   paperBand: paperBandFilterImg,
+  compactBand: compactBandImg,
   sumpCleaner: sumpCleanerImg,
   pressureBed: pressureBedImg,
   oilSkimmer: oilSkimmerImg,
@@ -43,7 +45,6 @@ export const productsWithoutImages = [
   "Water Purifiers",
   "Reusable Food Oil Filters",
   "High-Temperature Cooking Oil Filtration Units",
-  "Compact Band Filters",
   "Individual Machine Coolant Filters",
   "Compact Filters",
   "Oil Recovery Press Units",

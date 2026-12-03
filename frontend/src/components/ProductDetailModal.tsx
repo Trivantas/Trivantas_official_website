@@ -41,7 +41,6 @@ const ProductDetailModal: React.FC<ProductDetailModalProps> = ({ product, onClos
     "Water Purifiers",
     "Reusable Food Oil Filters",
     "High-Temperature Cooking Oil Filtration Units",
-    "Compact Band Filters",
     "Individual Machine Coolant Filters",
     "Compact Filters",
     "Oil Recovery Press Units",
