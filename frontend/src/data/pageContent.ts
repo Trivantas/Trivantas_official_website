@@ -125,18 +125,16 @@ export const pageContent: Record<string, PageContent> = {
                     "Coolant / Oil Sump Cleaners",
                     "Compact Pressure Bed Filters",
                     "Oil Skimmers",
-                    "Individual Machine Coolant Filters",
                     "Mobile Type Filters",
                     "Compact Filters",
                     "Magnetic Candle & Gravity Filters",
                     "Cartridge, RBC & Bag-Based Coolant/Oil Filters",
-                    "Oil Recovery Press Units",
+                    "Oil Recovery Press",
                     "Chip Wringer Systems",
                     "Up-Flow Filters",
                     "Self-Cleaning Industrial Filters",
                     "Reusable Oil & Coolant Filters",
-                    "Backwashable Filter Units",
-                    "Spare Parts for Filtration Systems (Bags, Paper, Candle, etc.)"
+                    "Backwashable Filter Units"
                 ]
             },
             {

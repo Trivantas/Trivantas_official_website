@@ -289,42 +289,6 @@
     }
   },
   {
-    "id": "individual-machine-coolant-filters",
-    "categoryLabel": "Advanced Filtration Systems",
-    "name": "Individual Machine Coolant Filters",
-    "capacity": "Per-machine sizing",
-    "efficiency": "Improves tool life",
-    "features": [
-      "Designed for individual machine-level coolant filtration",
-      "Efficient removal of metal chips, fines & sludge",
-      "Compact & space-saving design",
-      "Continuous or batch filtration operation",
-      "Low pressure drop for steady coolant flow",
-      "Easy access for cleaning & maintenance",
-      "Rugged construction for shop-floor use",
-      "Customizable filtration media & configurations"
-    ],
-    "icons": [
-      "🧰"
-    ],
-    "imageKey": "machineFilter",
-    "type": "Machine Filter",
-    "range": "As per customer requirements",
-    "accuracy": "As per customer requirements",
-    "applications": [
-      "CNC machining centers",
-      "Grinding machines",
-      "Lathes & milling machines",
-      "Automotive component manufacturing",
-      "Aerospace & precision engineering",
-      "Tool rooms & job shops",
-      "Metal cutting & forming operations"
-    ],
-    "specifications": {
-      "filterType": "Cartridge/Band"
-    }
-  },
-  {
     "id": "mobile-type-filters",
     "categoryLabel": "Advanced Filtration Systems",
     "name": "Mobile Type Filters",
@@ -491,7 +455,7 @@
   {
     "id": "oil-recovery-press-units",
     "categoryLabel": "Advanced Filtration Systems",
-    "name": "Oil Recovery Press Units",
+    "name": "Oil Recovery Press",
     "capacity": "Varies",
     "efficiency": "Extracts oil from sludge",
     "features": [
@@ -590,41 +554,6 @@
     ],
     "specifications": {
       "media": "Sand/GAC"
-    }
-  },
-  {
-    "id": "spare-parts-filtration",
-    "categoryLabel": "Advanced Filtration Systems",
-    "name": "Spare Parts for Filtration Systems (Bags, Paper, Candle, etc.)",
-    "capacity": "As per customer requirements",
-    "efficiency": "Consumables for filtration",
-    "features": [
-      "Wide range of filtration spare parts available",
-      "Compatible with most standard filtration systems",
-      "High dirt-holding capacity & consistent efficiency",
-      "Accurate dimensions for easy replacement",
-      "Strong mechanical strength & chemical resistance",
-      "Suitable for high flow & pressure conditions",
-      "Reliable performance in continuous operations"
-    ],
-    "icons": [
-      "⚙️"
-    ],
-    "imageKey": "spareParts",
-    "type": "Spare Parts",
-    "range": "As per customer requirements",
-    "accuracy": "As per customer requirements",
-    "applications": [
-      "Water & wastewater treatment plants",
-      "Chemical & petrochemical industries",
-      "Food & beverage processing units",
-      "Pharmaceutical & biotech plants",
-      "Paint, coating & ink manufacturing",
-      "Oil & gas & lubricant processing",
-      "Power plants & general manufacturing industries"
-    ],
-    "specifications": {
-      "items": "Bags, paper, candles"
     }
   },
   {

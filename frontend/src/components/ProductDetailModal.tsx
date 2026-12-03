@@ -41,14 +41,8 @@ const ProductDetailModal: React.FC<ProductDetailModalProps> = ({ product, onClos
     "Water Purifiers",
     "Reusable Food Oil Filters",
     "High-Temperature Cooking Oil Filtration Units",
-    "Individual Machine Coolant Filters",
     "Compact Filters",
-    "Oil Recovery Press Units",
-    "Chip Wringer Systems",
-    "Up-Flow Filters",
-    "Self-Cleaning Industrial Filters",
-    "Reusable Oil & Coolant Filters",
-    "Spare Parts for Filtration Systems (Bags, Paper, Candle, etc.)"
+    "Reusable Oil & Coolant Filters"
   ];
 
   const productsWithImages = [

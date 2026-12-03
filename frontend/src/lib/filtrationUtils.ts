@@ -19,6 +19,10 @@ import pressureBedImg from '@/assets/compact-pressure-bed-filters.png';
 import chRoAndUfImg from '@/assets/ChROandUF.png';
 import waterFiltrationTreatmentsImg from '@/assets/waterfiltrationtreatments.png';
 import compactBandImg from '@/assets/compactbandfilter.png';
+import oilPressImg from '@/assets/ORP.png';
+import chipWringerImg from '@/assets/chip wringer.png';
+import upFlowImg from '@/assets/Up-Flow Filter.png';
+import selfCleaningImg from '@/assets/Self-Cleaning Industrial Filters.png';
 
 export type FiltrationProduct = FiltrationItem;
 export { slugify, getFiltrationSlug, getFiltrationBySlug };
@@ -32,6 +36,10 @@ export const filtrationImageMap: Record<string, string> = {
   sumpCleaner: sumpCleanerImg,
   pressureBed: pressureBedImg,
   oilSkimmer: oilSkimmerImg,
+  oilPress: oilPressImg,
+  chipWringer: chipWringerImg,
+  upFlow: upFlowImg,
+  selfCleaning: selfCleaningImg,
   mobileFilter: mobileFilterImg,
   desalination: desalinationImg,
   membranePlants: chRoAndUfImg,
@@ -45,14 +53,8 @@ export const productsWithoutImages = [
   "Water Purifiers",
   "Reusable Food Oil Filters",
   "High-Temperature Cooking Oil Filtration Units",
-  "Individual Machine Coolant Filters",
   "Compact Filters",
-  "Oil Recovery Press Units",
-  "Chip Wringer Systems",
-  "Up-Flow Filters",
-  "Self-Cleaning Industrial Filters",
-  "Reusable Oil & Coolant Filters",
-  "Spare Parts for Filtration Systems (Bags, Paper, Candle, etc.)"
+  "Reusable Oil & Coolant Filters"
 ];
 
 /**
