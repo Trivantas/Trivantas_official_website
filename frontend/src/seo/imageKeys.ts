@@ -60,6 +60,7 @@ export const PRODUCT_IMAGEKEY_TO_ASSET_BASE: Record<string, string[]> = {
   chipWringer: ["chip wringer", "chip-wringer"],
   upFlow: ["Up-Flow Filter", "up-flow-filter"],
   selfCleaning: ["Self-Cleaning Industrial Filters", "self-cleaning-industrial-filters"],
+  vacuumFilter: ["vaccum filter", "vacuum-filter"],
   magneticSeparator: ["magnetic-separators-new"],
   zld: ["ZLD"],
   stp: ["STP"],

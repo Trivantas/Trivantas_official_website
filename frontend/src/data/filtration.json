@@ -759,6 +759,42 @@
     }
   },
   {
+    "id": "vacuum-filter",
+    "categoryLabel": "Advanced Filtration Systems",
+    "name": "Vacuum Filter",
+    "capacity": "Up to 2000 L/min",
+    "efficiency": "Up to 10–25 microns",
+    "features": [
+      "Vacuum-assisted filtration for high flow rates in a compact footprint",
+      "Continuous automatic media advancement with dry sludge cake discharge",
+      "Handles heavy sludge loads and fine metal particulates",
+      "Extends coolant life and improves machining surface finish",
+      "Low coolant carryover and reduced media consumption",
+      "Heavy-duty industrial construction for continuous operation",
+      "Suitable for standalone machines or centralized systems"
+    ],
+    "icons": [
+      "🌀"
+    ],
+    "imageKey": "vacuumFilter",
+    "type": "Vacuum Filter",
+    "range": "As per customer requirements",
+    "accuracy": "10–25 microns",
+    "applications": [
+      "CNC machining centers",
+      "Grinding & honing machines",
+      "Rolling mills & wire drawing",
+      "Automotive component manufacturing",
+      "Bearing & gear manufacturing",
+      "Centralized coolant filtration systems"
+    ],
+    "specifications": {
+      "filtrationMode": "Vacuum-assisted continuous band",
+      "material": "Mild Steel / Stainless Steel",
+      "sludgeDischarge": "Automatic dry cake discharge"
+    }
+  },
+  {
     "id": "desalination-process-water-solutions",
     "categoryLabel": "Advanced Filtration Systems",
     "name": "Desalination & Process Water Solutions",

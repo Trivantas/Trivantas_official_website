@@ -23,6 +23,7 @@ import oilPressImg from '@/assets/ORP.png';
 import chipWringerImg from '@/assets/chip wringer.png';
 import upFlowImg from '@/assets/Up-Flow Filter.png';
 import selfCleaningImg from '@/assets/Self-Cleaning Industrial Filters.png';
+import vacuumFilterImg from '@/assets/vaccum filter.jpg';
 
 export type FiltrationProduct = FiltrationItem;
 export { slugify, getFiltrationSlug, getFiltrationBySlug };
@@ -40,6 +41,7 @@ export const filtrationImageMap: Record<string, string> = {
   chipWringer: chipWringerImg,
   upFlow: upFlowImg,
   selfCleaning: selfCleaningImg,
+  vacuumFilter: vacuumFilterImg,
   mobileFilter: mobileFilterImg,
   desalination: desalinationImg,
   membranePlants: chRoAndUfImg,
