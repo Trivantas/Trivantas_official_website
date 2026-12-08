@@ -92,6 +92,7 @@ const Navigation = () => {
     { name: 'About Us', href: '/about' },
     { name: 'Products', href: '/products', hasDropdown: true },
     { name: 'Blogs', href: '/blogs' },
+    { name: 'Careers', href: '/careers' },
     { name: 'Contact', href: '/contact' },
     { name: 'Flipbook', href: '/TRIVANTAS_Flipbook.pdf' },
   ];

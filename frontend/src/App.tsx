@@ -51,6 +51,7 @@ const SparePartsProductDetail = lazyWithRetry(() => import("./pages/SparePartsPr
 const SpmProductDetail = lazyWithRetry(() => import("./pages/SpmProductDetail"));
 const Blogs = lazyWithRetry(() => import("./pages/Blogs"));
 const BlogDetail = lazyWithRetry(() => import("./pages/BlogDetail"));
+const Careers = lazyWithRetry(() => import("./pages/Careers"));
 const PrivacyPolicy = lazyWithRetry(() => import("./pages/PrivacyPolicy"));
 const TermsOfService = lazyWithRetry(() => import("./pages/TermsOfService"));
 const Schedule = lazyWithRetry(() => import("./pages/Schedule"));
@@ -95,6 +96,7 @@ const App = () => (
                     <Route path="/service-areas" element={<ServiceAreas />} />
                     <Route path="/blogs" element={<Blogs />} />
                     <Route path="/blogs/:id" element={<BlogDetail />} />
+                    <Route path="/careers" element={<Careers />} />
                     <Route path="/privacy-policy" element={<PrivacyPolicy />} />
                     <Route path="/terms-of-service" element={<TermsOfService />} />
                     <Route path="/privacy" element={<Navigate to="/privacy-policy" replace />} />

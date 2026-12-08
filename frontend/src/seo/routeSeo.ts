@@ -46,6 +46,11 @@ const staticRoutes: Record<string, Omit<PageSeoConfig, "path">> = {
     description:
       "Articles on filtration, coolant management, and industrial best practices from the Trivantas team.",
   },
+  "/careers": {
+    title: `Careers | Marketing Intern & Openings | ${BRAND}`,
+    description:
+      "Explore careers and internships at Trivantas. Now hiring a Marketing Intern to support B2B industrial marketing, content, and digital growth.",
+  },
   "/schedule": {
     title: `Schedule a Meeting | ${BRAND}`,
     description:
@@ -163,6 +168,7 @@ export const INDEXABLE_PATHS: readonly string[] = [
   "/service-areas",
   "/blogs",
   ...BLOG_ENTRIES.map((b) => b.path),
+  "/careers",
   "/schedule",
   "/flipbook",
   "/privacy-policy",

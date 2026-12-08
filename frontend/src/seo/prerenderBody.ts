@@ -184,6 +184,27 @@ function prerenderServiceAreas(): string {
   );
 }
 
+function prerenderCareers(): string {
+  return staticPageShell(
+    "Careers",
+    `
+      <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-foreground mb-4">Careers at Trivantas</h1>
+      <p class="text-base text-muted-foreground leading-relaxed mb-6">
+        We are currently open for hiring a <strong>Marketing Intern</strong> to support B2B industrial marketing,
+        LinkedIn and digital campaigns, product collateral, and lead-generation initiatives.
+      </p>
+      <h2 class="text-xl font-bold text-foreground mb-2">Open Role: Marketing Intern</h2>
+      <p class="text-sm text-muted-foreground mb-4">
+        Location: Pune / Hybrid · Duration: 3–6 Months · Department: Marketing &amp; Growth.
+      </p>
+      <p class="text-sm text-muted-foreground">
+        Send your resume and portfolio to
+        <a href="mailto:jagruti@trivantas.com" class="text-primary hover:underline font-medium">jagruti@trivantas.com</a>.
+      </p>
+    `.trim(),
+  );
+}
+
 export function renderPrerenderBody(routePath: string): string | undefined {
   const normalized = routePath === "" ? "/" : routePath.replace(/\/+$/, "") || "/";
 
@@ -383,6 +404,7 @@ export function renderPrerenderBody(routePath: string): string | undefined {
   if (normalized === "/about") return prerenderAbout();
   if (normalized === "/contact") return prerenderContact();
   if (normalized === "/service-areas") return prerenderServiceAreas();
+  if (normalized === "/careers") return prerenderCareers();
   if (normalized === "/" || normalized === "/products") {
     return undefined;
   }

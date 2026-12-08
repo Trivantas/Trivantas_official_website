@@ -497,6 +497,13 @@ export function jsonLdForPath(pathname: string, imageUrl?: string): object[] {
         "Trivantas plants and service coverage: Pune manufacturing, Ankleshwar Gujarat office, and B2B support for Mumbai, Jalgaon, Maharashtra, Gujarat, and pan-India industrial projects.",
       type: "WebPage",
     },
+    "/careers": {
+      name: "Careers",
+      title: `Careers | Marketing Intern & Openings | ${SITE_NAME}`,
+      description:
+        "Explore careers and internships at Trivantas. Currently open for a Marketing Intern supporting B2B industrial marketing and digital growth.",
+      type: "WebPage",
+    },
     "/schedule": {
       name: "Schedule Meeting",
       title: `Schedule a Meeting | ${SITE_NAME}`,
