@@ -20,7 +20,7 @@ const Flipbook = () => {
         <span className="font-bold text-foreground text-lg hidden sm:inline-block">
           Trivantas Official Flipbook
         </span>
-        <a href="/TRIVANTAS_Flipbook.pdf" download="TRIVANTAS_Flipbook.pdf" className="inline-flex">
+        <a href="/Flipbook.pdf" download="Flipbook.pdf" className="inline-flex">
           <Button variant="default" className="bg-primary hover:bg-primary-hover text-white gap-2 font-bold shadow-lg shadow-primary/20 rounded-xl">
             <Download className="h-4 w-4" /> Download PDF
           </Button>
@@ -30,12 +30,12 @@ const Flipbook = () => {
       {/* Embed container */}
       <div className="flex-grow w-full relative bg-muted/30">
         <object
-          data="/TRIVANTAS_Flipbook.pdf"
+          data="/Flipbook.pdf"
           type="application/pdf"
           className="absolute inset-0 w-full h-full"
         >
           <iframe
-            src="/TRIVANTAS_Flipbook.pdf"
+            src="/Flipbook.pdf"
             className="w-full h-full border-none"
             title="Trivantas Flipbook"
           >
@@ -43,7 +43,7 @@ const Flipbook = () => {
               <p className="text-muted-foreground text-lg max-w-md">
                 Your browser or extension layout does not support previewing this PDF directly.
               </p>
-              <a href="/TRIVANTAS_Flipbook.pdf" download="TRIVANTAS_Flipbook.pdf">
+              <a href="/Flipbook.pdf" download="Flipbook.pdf">
                 <Button variant="default" className="bg-primary hover:bg-primary-hover text-white gap-2 font-bold rounded-xl">
                   <Download className="h-4 w-4" /> Download Flipbook PDF
                 </Button>

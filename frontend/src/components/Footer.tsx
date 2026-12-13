@@ -75,7 +75,7 @@ const Footer = () => {
               </li>
               <li>
                 <a
-                  href="/TRIVANTAS_Flipbook.pdf"
+                  href="/Flipbook.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-primary-foreground/80 hover:text-primary transition-colors"

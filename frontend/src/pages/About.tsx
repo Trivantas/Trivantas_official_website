@@ -121,7 +121,7 @@ const About = () => {
                   variant="outline" 
                   size="lg" 
                   className="border-border hover:bg-accent text-foreground rounded-xl"
-                  onClick={() => window.open('/TRIVANTAS_Flipbook.pdf', '_blank')}
+                  onClick={() => window.open('/Flipbook.pdf', '_blank')}
                 >
                   View Flipbook
                 </Button>

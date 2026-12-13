@@ -94,7 +94,7 @@ const Navigation = () => {
     { name: 'Blogs', href: '/blogs' },
     { name: 'Careers', href: '/careers' },
     { name: 'Contact', href: '/contact' },
-    { name: 'Flipbook', href: '/TRIVANTAS_Flipbook.pdf' },
+    { name: 'Flipbook', href: '/Flipbook.pdf' },
   ];
 
   const isActive = (path: string) => location.pathname === path;

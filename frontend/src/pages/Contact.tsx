@@ -287,7 +287,7 @@ const Contact = () => {
                     <Button
                       variant="outline"
                       className="w-full justify-start"
-                      onClick={() => window.open('/TRIVANTAS_Flipbook.pdf', '_blank')}
+                      onClick={() => window.open('/Flipbook.pdf', '_blank')}
                     >
                       View Flipbook
                     </Button>
