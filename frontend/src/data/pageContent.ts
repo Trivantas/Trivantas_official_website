@@ -135,7 +135,8 @@ export const pageContent: Record<string, PageContent> = {
                     "Self-Cleaning Industrial Filters",
                     "Reusable Oil & Coolant Filters",
                     "Backwashable Filter Units",
-                    "Vacuum Filter"
+                    "Vacuum Filter",
+                    "Industrial Coolant Filtration System"
                 ]
             },
             {

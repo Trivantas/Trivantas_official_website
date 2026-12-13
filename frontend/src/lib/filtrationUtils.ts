@@ -21,9 +21,8 @@ import waterFiltrationTreatmentsImg from '@/assets/waterfiltrationtreatments.png
 import compactBandImg from '@/assets/compactbandfilter.png';
 import oilPressImg from '@/assets/ORP.png';
 import chipWringerImg from '@/assets/chip wringer.png';
-import upFlowImg from '@/assets/Up-Flow Filter.png';
+import upFlowImg from '@/assets/upflow filter.jpg';
 import selfCleaningImg from '@/assets/Self-Cleaning Industrial Filters.png';
-import vacuumFilterImg from '@/assets/vaccum filter.jpg';
 
 export type FiltrationProduct = FiltrationItem;
 export { slugify, getFiltrationSlug, getFiltrationBySlug };
@@ -41,7 +40,6 @@ export const filtrationImageMap: Record<string, string> = {
   chipWringer: chipWringerImg,
   upFlow: upFlowImg,
   selfCleaning: selfCleaningImg,
-  vacuumFilter: vacuumFilterImg,
   mobileFilter: mobileFilterImg,
   desalination: desalinationImg,
   membranePlants: chRoAndUfImg,
@@ -56,7 +54,9 @@ export const productsWithoutImages = [
   "Reusable Food Oil Filters",
   "High-Temperature Cooking Oil Filtration Units",
   "Compact Filters",
-  "Reusable Oil & Coolant Filters"
+  "Reusable Oil & Coolant Filters",
+  "Vacuum Filter",
+  "Industrial Coolant Filtration System"
 ];
 
 /**

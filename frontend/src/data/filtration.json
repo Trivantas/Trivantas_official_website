@@ -795,6 +795,42 @@
     }
   },
   {
+    "id": "industrial-coolant-filtration-system",
+    "categoryLabel": "Advanced Filtration Systems",
+    "name": "Industrial Coolant Filtration System",
+    "capacity": "As per application requirement",
+    "efficiency": "High-purity particulate & sludge removal",
+    "features": [
+      "Continuous removal of metal chips, fines, and suspended sludge from industrial coolants",
+      "Supports water-based emulsions and neat cutting oils across machining lines",
+      "Extends coolant service life and reduces disposal and replacement costs",
+      "Improves tool life, dimensional accuracy, and workpiece surface finish",
+      "Configurable multi-stage filtration (magnetic, band, cartridge, or bag)",
+      "Low-maintenance operation with automatic sludge discharge options",
+      "Heavy-duty industrial construction for standalone or plant-wide integration"
+    ],
+    "icons": [
+      "🌀"
+    ],
+    "imageKey": "industrialCoolantFiltration",
+    "type": "Coolant Filtration",
+    "range": "As per customer requirements",
+    "accuracy": "As per customer requirements",
+    "applications": [
+      "CNC machining centers",
+      "Grinding & honing machines",
+      "Turning, milling & drilling lines",
+      "Automotive component manufacturing",
+      "Aerospace & precision engineering",
+      "Heavy engineering & metalworking shops"
+    ],
+    "specifications": {
+      "coolantCompatibility": "Water-based & Oil-based coolants",
+      "material": "Mild Steel / Stainless Steel",
+      "automation": "Semi-automatic / Fully automatic"
+    }
+  },
+  {
     "id": "desalination-process-water-solutions",
     "categoryLabel": "Advanced Filtration Systems",
     "name": "Desalination & Process Water Solutions",

@@ -42,7 +42,9 @@ const ProductDetailModal: React.FC<ProductDetailModalProps> = ({ product, onClos
     "Reusable Food Oil Filters",
     "High-Temperature Cooking Oil Filtration Units",
     "Compact Filters",
-    "Reusable Oil & Coolant Filters"
+    "Reusable Oil & Coolant Filters",
+    "Vacuum Filter",
+    "Industrial Coolant Filtration System"
   ];
 
   const productsWithImages = [

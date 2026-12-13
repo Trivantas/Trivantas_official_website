@@ -82,9 +82,8 @@ import waterFiltrationTreatmentsImg from '@/assets/waterfiltrationtreatments.png
 import compactBandImg from '@/assets/compactbandfilter.png';
 import oilPressImg from '@/assets/ORP.png';
 import chipWringerImg from '@/assets/chip wringer.png';
-import upFlowImg from '@/assets/Up-Flow Filter.png';
+import upFlowImg from '@/assets/upflow filter.jpg';
 import selfCleaningImg from '@/assets/Self-Cleaning Industrial Filters.png';
-import vacuumFilterImg from '@/assets/vaccum filter.jpg';
 import magneticTypeChipConveyorImg from '@/assets/Magnetic Type Chip Conveyor.jpg';
 import coolingConveyorsImg from '@/assets/Cooling Conveyors.jpg';
 import aeroMechanicalConveyorsImg from '@/assets/Aero-Mechanical Conveyors.jpg';
@@ -192,7 +191,6 @@ export const PRODUCT_IMAGE_MAP: Record<string, string> = {
   chipWringer: chipWringerImg,
   upFlow: upFlowImg,
   selfCleaning: selfCleaningImg,
-  vacuumFilter: vacuumFilterImg,
   magneticSeparator: magneticSeparatorImg,
   zld: zldImg,
   stp: stpProductImg,
@@ -256,6 +254,8 @@ export const productsWithoutImages = [
   "High-Temperature Cooking Oil Filtration Units",
   "Compact Filters",
   "Reusable Oil & Coolant Filters",
+  "Vacuum Filter",
+  "Industrial Coolant Filtration System",
 ];
 
 export const productsWithImages = [
