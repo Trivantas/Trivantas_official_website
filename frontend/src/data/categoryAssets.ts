@@ -69,6 +69,9 @@ import stpImg from '@/assets/sewage-treatment-plant.jpg';
 import stpProductImg from '@/assets/STP.jpeg';
 import etpImg from '@/assets/effluent-treatment-plants.jpeg';
 import lubricationImg from '@/assets/lubrication-system.png';
+import radialLubricatorImg from '@/assets/lubrications/11_multiline_radial_lubricator.jpg';
+import airOilMistImg from '@/assets/lubrications/air and oil mist lubrication system.png';
+import pneumaticGreasePumpImg from '@/assets/lubrications/air_operated_pneumatic_grease_pump.jpg';
 import desalinationImg from '@/assets/desalination.jpeg';
 import sumpCleanerImg from '@/assets/sump-cleaner.jpeg';
 import magBandFilterImg from '@/assets/Mag Band Filter.png';
@@ -204,6 +207,11 @@ export const PRODUCT_IMAGE_MAP: Record<string, string> = {
   membranePlants: chRoAndUfImg,
   mineralWater: waterFiltrationTreatmentsImg,
 
+  // Lubrication
+  airOilMist: airOilMistImg,
+  radialLubricator: radialLubricatorImg,
+  pneumaticGreasePump: pneumaticGreasePumpImg,
+
   // Defaults/Fallbacks
   electromagneticFlow: electromagneticFlowMeterImg,
   ultrasonic: ultrasonicLevelSensorImgV2,
@@ -297,6 +305,10 @@ export const productsWithImages = [
   "Polyester Media",
   "AHU Air Filter (Box Type / Flange Type)",
   "AHU Air Filter (Pocket Type)",
+  // Lubrication Systems items
+  "Air & Oil Mist Lubrication Systems",
+  "Multiline Radial Lubricators",
+  "Pneumatic Grease Pumps",
 ];
 
 export function getCategoryHeroSlides(category?: string): string[] {

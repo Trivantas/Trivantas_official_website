@@ -85,11 +85,15 @@ const ProductDetailModal: React.FC<ProductDetailModalProps> = ({ product, onClos
     "EDM Filter",
     "Polyester Media",
     "AHU Air Filter (Box Type / Flange Type)",
-    "AHU Air Filter (Pocket Type)"
+    "AHU Air Filter (Pocket Type)",
+    // Lubrication Systems
+    "Air & Oil Mist Lubrication Systems",
+    "Multiline Radial Lubricators",
+    "Pneumatic Grease Pumps"
   ];
 
   // Check if we should use the new text-heavy layout (no image)
-  const isTextLayout = category === 'spm' || category === 'lubrication-systems' || (category === 'handling' && !productsWithImages.includes(product?.name)) || productsWithoutImages.includes(product?.name);
+  const isTextLayout = category === 'spm' || ((category === 'handling' || category === 'lubrication-systems') && !productsWithImages.includes(product?.name)) || productsWithoutImages.includes(product?.name);
 
   return (
     <Dialog open={!!product} onOpenChange={onClose}>

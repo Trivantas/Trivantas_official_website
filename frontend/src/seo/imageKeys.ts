@@ -75,6 +75,9 @@ export const PRODUCT_IMAGEKEY_TO_ASSET_BASE: Record<string, string[]> = {
 
   // Lubrication & SPMs
   lubrication: ["lubrication-system", "lubrication-hero-slide3"],
+  airOilMist: ["air and oil mist lubrication system"],
+  radialLubricator: ["11_multiline_radial_lubricator"],
+  pneumaticGreasePump: ["air_operated_pneumatic_grease_pump"],
   
   // Spare Parts
   spareParts: ["spare-parts-main"],
